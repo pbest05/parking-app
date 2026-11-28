@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="402" height="330" viewBox="0 0 402 330">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5A93EE"/>
+      <stop offset="0.6" stop-color="#4A86E8"/>
+      <stop offset="1" stop-color="#3A74D6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.25" r="0.55">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="gridMask" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.16"/>
+    </linearGradient>
+    <mask id="m"><rect width="402" height="330" fill="url(#gridMask)"/></mask>
+  </defs>
+
+  <rect width="402" height="330" fill="url(#base)"/>
+  <rect width="402" height="330" fill="url(#glow)"/>
+
+  <g fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1">
+    <circle cx="201" cy="110" r="120"/>
+    <circle cx="201" cy="110" r="165"/>
+    <circle cx="201" cy="110" r="210"/>
+  </g>
+
+  <g mask="url(#m)" stroke="#FFFFFF" stroke-width="1" fill="none">
+    <path d="M0 200 H402 M0 230 H402 M0 260 H402 M0 290 H402 M0 320 H402"/>
+    <path d="M40 200 V330 M100 200 V330 M160 200 V330 M220 200 V330 M280 200 V330 M340 200 V330 M400 200 V330"/>
+  </g>
+</svg>
